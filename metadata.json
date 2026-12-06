@@ -1,0 +1,6 @@
+{
+  "name": "Révision EFR — Spirométrie & Suivi",
+  "description": "Modèle interactif de révision des Épreuves Fonctionnelles Respiratoires (EFR) avec simulateur de courbe débit-volume, fiche synthétique et tableaux de suivi spirométrique.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
